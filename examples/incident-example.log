@@ -1,0 +1,12 @@
+2026-01-15 08:30:12 [INFO] [servico-exemplo] Serviço de exemplo iniciado em host-exemplo-01
+2026-01-15 08:31:05 [INFO] [rede] Verificação de conectividade concluída
+2026-01-15 08:42:18 [WARNING] [rede] Latência alta na resposta de 192.0.2.10
+2026-01-15 08:47:03 [WARNING] [rede] Latência alta na resposta de 192.0.2.10
+2026-01-15 08:52:40 [ERROR] [rede] Falha ao conectar em 192.0.2.10 na porta 443
+2026-01-15 08:53:11 [ERROR] [rede] Falha ao conectar em 192.0.2.10 na porta 443
+2026-01-15 08:55:02 [WARNING] [disco] Espaço livre abaixo de 15% no volume de exemplo
+2026-01-15 09:02:27 [ERROR] [servico-exemplo] Tempo de resposta acima do limite configurado
+2026-01-15 09:05:44 [INFO] [rede] Conectividade restabelecida com 192.0.2.10
+2026-01-15 09:07:19 [INFO] [servico-exemplo] Verificação de rotina concluída sem erros
+2026-01-15 09:15:00 [INFO] [disco] Espaço livre dentro do limite esperado
+linha de exemplo fora do formato, para mostrar a contagem de linhas não reconhecidas
